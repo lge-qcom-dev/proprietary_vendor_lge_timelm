@@ -241,9 +241,7 @@ PRODUCT_PACKAGES += \
     libllvm-qcom \
     libxml \
     btaudio_offload_if \
-    audio.primary.kona \
     vendor.qti.hardware.bluetooth_audio@2.0-impl \
-    liba2dpoffload \
     libacdb-fts \
     libacdbloader \
     libacdbrtac \
@@ -276,7 +274,6 @@ PRODUCT_PACKAGES += \
     libqcodec2_v4l2codec \
     libqtigef \
     libsmwrapper \
-    libssrec \
     libsurround_3mic_proc \
     libwebrtc_audio_preprocessing \
     libasphere \
